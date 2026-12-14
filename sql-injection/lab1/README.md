@@ -1,5 +1,8 @@
 # SQL injection en la cláusula WHERE para obtener datos ocultos
 
+> 🇬🇧 [English version](en/README.md)
+
+
 **Plataforma:** PortSwigger Web Security Academy
 **Nivel:** Apprentice
 **Estado:** ✅ Resuelto
