@@ -1,5 +1,8 @@
 # SQL injection vulnerability allowing login bypass
 
+> 🇬🇧 [English version](en/README.md)
+
+
 Lab de **PortSwigger Web Security Academy**.
 
 <img width="885" height="105" alt="image" src="https://github.com/user-attachments/assets/0c76eab7-6e1e-43f4-af1f-dfdbe6507c4d" />
