@@ -1,5 +1,8 @@
 # SQL Injection — Consulta del tipo y versión de la base de datos (Oracle)
 
+> 🇬🇧 [English version](en/README.md)
+
+
 > **Lab de PortSwigger Web Security Academy** · Categoría: SQL injection · Dificultad: *Practitioner*
 > Estado: ✅ **Resuelto**
 
