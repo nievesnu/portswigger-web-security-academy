@@ -1,6 +1,6 @@
 # PortSwigger Web Security Academy
 
-> 🇪🇸 [Versión en español](../README.md)
+> 🇪🇸 [Versión en español](../README.md) · 📁 Part of my [cybersecurity portfolio](https://github.com/nievesnu/cybersecurity-portfolio)
 
 Write-ups of the [PortSwigger Web Security Academy](https://portswigger.net/web-security) labs I complete. Each write-up explains the vulnerability, the payload used, why it works and how to mitigate it.
 
